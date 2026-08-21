@@ -1,6 +1,5 @@
-# open-voice-driver
-
-An open-source, OS-level voice driver for Linux that enables deep system control through natural voice commands.
+# User-Space AI Operating Agent
+**Version: v0.1**
 
 > ⚠️ This project is in early development. Contributions and discussions are welcome.
 
