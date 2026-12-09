@@ -1,0 +1,60 @@
+# Responsibility: Exclude generated builds, IDE state, binaries, and local temporary files from Git.
+# CMake
+build/
+build-*/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+CTestTestfile.cmake
+DartConfiguration.tcl
+Testing/
+compile_commands.json
+
+# Visual Studio and MSVC
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.suo
+*.user
+*.pdb
+*.idb
+*.ilk
+*.obj
+*.pch
+*.ipdb
+*.iobj
+*.tlog
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+
+# Build outputs
+*.exe
+*.dll
+*.lib
+*.exp
+*.a
+*.so
+*.dylib
+*.app
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
